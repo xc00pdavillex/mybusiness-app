@@ -1,0 +1,55 @@
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+}
+
+android {
+    namespace 'com.business.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.business.app"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    // For Maps
+    implementation 'com.google.android.gms:play-services-maps:18.2.0'
+    // For Location
+    implementation 'com.google.android.gms:play-services-location:21.0.1'
+    // Room for DB
+    implementation "androidx.room:room-runtime:2.6.1"
+    implementation "androidx.room:room-ktx:2.6.1"
+    annotationProcessor "androidx.room:room-compiler:2.6.1"
+    // Navigation
+    implementation "androidx.navigation:navigation-fragment-ktx:2.7.7"
+    implementation "androidx.navigation:navigation-ui-ktx:2.7.7"
+    // Coroutines
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
+    // RecyclerView
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    // For Charts (Expenses)
+    implementation 'com.github.PhilJay:MPAndroidChart:v3.1.0'
+    // NFC
+    implementation 'androidx.core:core-ktx:1.12.0' // already there but ok
+}
